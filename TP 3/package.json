@@ -1,0 +1,17 @@
+{
+  "name": "tp-3",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "yargs": "^18.0.0"
+  }
+}
